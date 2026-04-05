@@ -1,0 +1,47 @@
+# Robots.txt - Compro Tu Coche Asturias
+# Última actualización: 5 de abril de 2026
+
+User-agent: *
+Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /img/
+Allow: /pages/
+
+# Desindexar/bloquear rutas que no queremos
+Disallow: /admin/
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /*.json$
+Disallow: /*.bak$
+Disallow: /*.log$
+
+# Permitir generadores del sitio
+User-agent: Googlebot
+Allow: /
+
+# Sitemap XML
+Sitemap: https://www.comprotucochealmejorprecio.es/sitemap.xml
+Sitemap: https://www.comprotucochealmejorprecio.es/sitemap-pages.xml
+
+# Crawl delay (sin delay = máxima velocidad)
+Crawl-delay: 0
+
+# Comentarios para otros crawlers
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 1
+
+# Bloquear scraping agresivo
+User-agent: MJ12bot
+Allow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /

@@ -1,0 +1,13 @@
+{
+  "name": "compro-tu-coche-asturias",
+  "version": "1.0.0",
+  "description": "Sistema de generación de páginas para SEO local en Asturias",
+  "main": "generate.js",
+  "scripts": {
+    "generate": "node generate.js",
+    "start": "npm run generate"
+  },
+  "keywords": ["seo", "static-site", "asturias"],
+  "author": "",
+  "license": "ISC"
+}
