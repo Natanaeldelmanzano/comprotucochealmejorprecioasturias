@@ -51,7 +51,7 @@
         <div class="navbar-main">
             <div class="navbar-content">
                 <div class="logo">
-                    <img src="/img/logo3.png" alt="Compro Tu Coche Asturias" style="height: 50px; width: auto;">
+                    <a href="#inicio" title="Ir a inicio"><img src="/img/logo3.png" alt="Compro Tu Coche Asturias" style="height: 50px; width: auto;"></a>
                 </div>
                 
                 <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
@@ -62,8 +62,32 @@
                 
                 <ul class="nav-menu" id="navMenu">
                     <li><a href="#inicio" class="nav-link">Inicio</a></li>
-                    <li><a href="#como-funciona" class="nav-link">Cómo Funciona</a></li>
-                    <li><a href="#cobertura" class="nav-link">Zonas</a></li>
+                    
+                    <!-- SERVICIOS DROPDOWN -->
+                    <li class="nav-dropdown">
+                        <a href="#" class="nav-link nav-toggle-dropdown">Servicios ▼</a>
+                        <ul class="nav-submenu" id="serviciosMenu">
+                            <li><a href="pages/coches-averiados.html">Coches Averiados</a></li>
+                            <li><a href="pages/coches-sin-itv.html">Coches Sin ITV</a></li>
+                            <li><a href="pages/coches-siniestrados.html">Coches Siniestrados</a></li>
+                            <li><a href="pages/coches-desguace.html">Coches Desguace</a></li>
+                            <li><a href="pages/coches-no-arranca.html">Coches No Arranca</a></li>
+                        </ul>
+                    </li>
+                    
+                    <!-- ZONAS DROPDOWN -->
+                    <li class="nav-dropdown">
+                        <a href="#" class="nav-link nav-toggle-dropdown">Zonas ▼</a>
+                        <ul class="nav-submenu" id="zonasMenu">
+                            <li><a href="pages/oviedo.html">Oviedo</a></li>
+                            <li><a href="pages/gijon.html">Gijón</a></li>
+                            <li><a href="pages/aviles.html">Avilés</a></li>
+                            <li><a href="pages/mieres.html">Mieres</a></li>
+                            <li><a href="pages/siero.html">Siero</a></li>
+                            <li><a href="pages/llanera.html">Llanera</a></li>
+                        </ul>
+                    </li>
+                    
                     <li><a href="#contacto" class="nav-link">Contacto</a></li>
                     <li><a href="#formulario" class="nav-cta">Tasación Gratis</a></li>
                 </ul>
@@ -143,35 +167,35 @@
             <p class="section-subtitle">Nos desplazamos GRATIS a cualquier punto de Asturias</p>
             
             <div class="ciudades-grid">
-                <div class="ciudad-card">
+                <a href="pages/oviedo.html" class="ciudad-card">
                     <h3>Oviedo</h3>
                     <p>Centro, Naranco, La Corredoria, Cristo, Teatinos y todos los barrios</p>
-                </div>
+                </a>
                 
-                <div class="ciudad-card">
+                <a href="pages/gijon.html" class="ciudad-card">
                     <h3>Gijón</h3>
                     <p>La Calzada, Cimavilla, El Llano, Somió, Montevil y toda la ciudad</p>
-                </div>
+                </a>
                 
-                <div class="ciudad-card">
+                <a href="pages/aviles.html" class="ciudad-card">
                     <h3>Avilés</h3>
                     <p>Centro, La Luz, Versalles, Llaranes y todos los distritos</p>
-                </div>
+                </a>
                 
-                <div class="ciudad-card">
+                <a href="pages/mieres.html" class="ciudad-card">
                     <h3>Mieres</h3>
                     <p>Mieres del Camino, Figaredo, Turón y todo el concejo</p>
-                </div>
+                </a>
                 
-                <div class="ciudad-card">
+                <a href="pages/siero.html" class="ciudad-card">
                     <h3>Siero</h3>
                     <p>Lugones, Pola de Siero, La Fresneda y todas las parroquias</p>
-                </div>
+                </a>
                 
-                <div class="ciudad-card">
+                <a href="pages/llanera.html" class="ciudad-card">
                     <h3>Llanera</h3>
                     <p>Posada, Lugo de Llanera y todo el municipio</p>
-                </div>
+                </a>
             </div>
             
             <div style="text-align: center; margin-top: 2rem;">
@@ -192,37 +216,37 @@
             </p>
             
             <div class="problematicos-grid">
-                <div class="problematico-card">
+                <a href="pages/coches-averiados.html" class="problematico-card">
                     <img src="/img/img1.jpeg" alt="Coches averiados">
                     <div class="problematico-card-content">
                         <h3>Averiados</h3>
                         <p>Motor, caja, embrague. No necesitas reparar.</p>
                     </div>
-                </div>
+                </a>
                 
-                <div class="problematico-card">
+                <a href="pages/coches-sin-itv.html" class="problematico-card">
                     <img src="/img/img3.png" alt="Sin ITV">
                     <div class="problematico-card-content">
                         <h3>Sin ITV</h3>
                         <p>ITV caducada o no pasa. No necesitas pasarla.</p>
                     </div>
-                </div>
+                </a>
                 
-                <div class="problematico-card">
+                <a href="pages/coches-siniestrados.html" class="problematico-card">
                     <img src="/img/img4.png" alt="Siniestrados">
                     <div class="problematico-card-content">
                         <h3>Siniestrados</h3>
                         <p>Accidente, granizo, inundación.</p>
                     </div>
-                </div>
+                </a>
                 
-                <div class="problematico-card">
+                <a href="pages/coches-no-arranca.html" class="problematico-card">
                     <img src="/img/img5.png" alt="No arranca">
                     <div class="problematico-card-content">
                         <h3>No Arranca</h3>
                         <p>Nos desplazamos con grúa incluida.</p>
                     </div>
-                </div>
+                </a>
             </div>
         </div>
     </section>
@@ -353,23 +377,23 @@
                     <div class="footer-column">
                         <h3>Servicios</h3>
                         <div class="footer-links">
-                            <a href="/compra-coches.html">Compra de Coches</a>
-                            <a href="/tasacion.html">Tasación Gratuita</a>
-                            <a href="/averiados.html">Coches Averiados</a>
-                            <a href="/sin-itv.html">Sin ITV</a>
-                            <a href="/siniestrados.html">Siniestrados</a>
+                            <a href="pages/coches-averiados.html">Coches Averiados</a>
+                            <a href="pages/coches-sin-itv.html">Sin ITV</a>
+                            <a href="pages/coches-siniestrados.html">Siniestrados</a>
+                            <a href="pages/coches-desguace.html">Desguace</a>
+                            <a href="pages/coches-no-arranca.html">No Arranca</a>
                         </div>
                     </div>
                     
                     <div class="footer-column">
                         <h3>Ciudades</h3>
                         <div class="footer-links">
-                            <a href="/oviedo.html">Oviedo</a>
-                            <a href="/gijon.html">Gijón</a>
-                            <a href="/aviles.html">Avilés</a>
-                            <a href="/mieres.html">Mieres</a>
-                            <a href="/siero.html">Siero</a>
-                            <a href="/llanera.html">Llanera</a>
+                            <a href="pages/oviedo.html">Oviedo</a>
+                            <a href="pages/gijon.html">Gijón</a>
+                            <a href="pages/aviles.html">Avilés</a>
+                            <a href="pages/mieres.html">Mieres</a>
+                            <a href="pages/siero.html">Siero</a>
+                            <a href="pages/llanera.html">Llanera</a>
                         </div>
                     </div>
                 </div>
@@ -382,8 +406,9 @@
                     <p class="copyright">© 2025 Compro Tu Coche Asturias. Todos los derechos reservados.</p>
                     <div class="footer-legal">
                         <a href="/aviso-legal.html">Aviso Legal</a>
-                        <a href="/politica-privacidad.html">Política de Privacidad</a>
-                        <a href="/cookies.html">Política de Cookies</a>
+                        <a href="/politicas-privacidad.html">Privacidad</a>
+                        <a href="/politicas-cookies.html">Cookies</a>
+                        <a href="/terminos-servicio.html">Términos</a>
                     </div>
                 </div>
             </div>
