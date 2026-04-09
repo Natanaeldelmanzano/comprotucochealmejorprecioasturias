@@ -1,513 +1,568 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Página principal (raíz) -->
   <url>
     <loc>https://www.comprotucochealmejorprecio.es/</loc>
-    <lastmod>2026-04-05</lastmod>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  
+  <!-- Páginas legales (raíz) -->
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/aviso-legal.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/politicas-privacidad.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/politicas-cookies.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/terminos-servicio.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <!-- Páginas de ciudades principales (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/gijon.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/gijon.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/aviles.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/aviles.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/mieres.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/mieres.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/siero.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/siero.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/llanera.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/llanera.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- Páginas temáticas principales (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-averiados.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-averiados.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-sin-itv.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-sin-itv.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-siniestrados.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-siniestrados.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-desguace.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-desguace.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-no-arranca.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+  
+  <!-- Barrios de Oviedo (/pages/) -->
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-no-arranca.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo-centro.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo-centro.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo-naranco.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo-naranco.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo-corredoria.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo-corredoria.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo-cristo.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo-cristo.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo-teatinos.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo-teatinos.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo-uviedo.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo-uviedo.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo-argañosa.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo-argañosa.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo-pumarín.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo-pumarin.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo-ventanielles.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo-ventanielles.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo-otero.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo-otero.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/oviedo-colloto.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/oviedo-colloto.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Barrios de Gijón (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/gijon-calzada.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/gijon-calzada.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/gijon-cimavilla.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/gijon-cimavilla.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/gijon-llano.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/gijon-llano.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/gijon-somio.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/gijon-somio.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/gijon-montevil.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/gijon-montevil.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/gijon-bibio.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/gijon-bibio.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/gijon-arena.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/gijon-arena.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/gijon-nuevo-gijon.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/gijon-nuevo-gijon.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/gijon-contrueces.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/gijon-contrueces.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/gijon-viesques.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Barrios de Avilés (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/aviles-centro.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/gijon-viesques.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/aviles-luz.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/aviles-centro.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/aviles-versalles.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/aviles-luz.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/aviles-llaranes.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/aviles-versalles.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/aviles-cabrales.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/aviles-llaranes.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/aviles-quirinal.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/aviles-cabrales.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/aviles-carriona.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/aviles-quirinal.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/aviles-villalegre.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/aviles-carriona.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/aviles-miranda.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Barrios de Mieres (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/mieres-mieres.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/aviles-villalegre.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/mieres-figaredo.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/aviles-miranda.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/mieres-turon.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-averiados-oviedo.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/mieres-ujo.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/mieres-santa-rosa.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Barrios de Siero (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/siero-lugones.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/siero-pola.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/siero-fresneda.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/siero-colloto.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/siero-peral.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Barrios de Llanera (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/llanera-posada.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/llanera-lugo.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/llanera-morgal.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Páginas combinadas: Oviedo + Temáticas (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-averiados-oviedo.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-sin-itv-oviedo.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-sin-itv-oviedo.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-siniestrados-oviedo.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-siniestrados-oviedo.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-desguace-oviedo.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-desguace-oviedo.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-no-arranca-oviedo.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-no-arranca-oviedo.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- Páginas combinadas: Gijón + Temáticas (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-averiados-gijon.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-averiados-gijon.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-sin-itv-gijon.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-sin-itv-gijon.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-siniestrados-gijon.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-siniestrados-gijon.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-desguace-gijon.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-desguace-gijon.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-no-arranca-gijon.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- Páginas combinadas: Avilés + Temáticas (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-averiados-aviles.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-no-arranca-gijon.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-sin-itv-aviles.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-averiados-aviles.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-siniestrados-aviles.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-sin-itv-aviles.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-desguace-aviles.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-siniestrados-aviles.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-no-arranca-aviles.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- Páginas combinadas: Mieres + Temáticas (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-averiados-mieres.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-desguace-aviles.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-sin-itv-mieres.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-no-arranca-aviles.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-siniestrados-mieres.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-averiados-mieres.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-desguace-mieres.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-sin-itv-mieres.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-no-arranca-mieres.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- Páginas combinadas: Siero + Temáticas (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-averiados-siero.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-siniestrados-mieres.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-sin-itv-siero.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-desguace-mieres.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-siniestrados-siero.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-no-arranca-mieres.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-desguace-siero.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-averiados-siero.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-no-arranca-siero.html</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- Páginas combinadas: Llanera + Temáticas (/pages/) -->
+  <url>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-averiados-llanera.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-sin-itv-siero.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-sin-itv-llanera.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-siniestrados-siero.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-siniestrados-llanera.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-desguace-siero.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-desguace-llanera.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-no-arranca-siero.html</loc>
-    <lastmod>2026-04-05</lastmod>
+    <loc>https://www.comprotucochealmejorprecio.es/pages/coches-no-arranca-llanera.html</loc>
+    <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-averiados-llanera.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-sin-itv-llanera.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-siniestrados-llanera.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-desguace-llanera.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/coches-no-arranca-llanera.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/mieres-mieres.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/mieres-figaredo.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/mieres-turon.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/mieres-ujo.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/mieres-santa-rosa.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/siero-lugones.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/siero-pola.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/siero-fresneda.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/siero-colloto.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/siero-peral.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/llanera-posada.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/llanera-lugo.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.comprotucochealmejorprecio.es/llanera-morgal.html</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 </urlset>
