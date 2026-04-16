@@ -1,0 +1,122 @@
+# Redirecciones - Compro Tu Coche Asturias
+# Redirige URLs antiguas (sin /pages/) a nuevas URLs (con /pages/)
+
+# Redirigir dominio apex a www (canónico)
+https://comprotucochealmejorprecio.es/* https://www.comprotucochealmejorprecio.es/:splat 301!
+
+# Forzar HTTPS
+http://www.comprotucochealmejorprecio.es/* https://www.comprotucochealmejorprecio.es/:splat 301!
+http://comprotucochealmejorprecio.es/* https://www.comprotucochealmejorprecio.es/:splat 301!
+
+# Redirecciones de URLs antiguas a /pages/
+# Ciudades principales
+/oviedo.html /pages/oviedo.html 301
+/gijon.html /pages/gijon.html 301
+/aviles.html /pages/aviles.html 301
+/mieres.html /pages/mieres.html 301
+/siero.html /pages/siero.html 301
+/llanera.html /pages/llanera.html 301
+
+# Temáticas principales
+/coches-averiados.html /pages/coches-averiados.html 301
+/coches-sin-itv.html /pages/coches-sin-itv.html 301
+/coches-siniestrados.html /pages/coches-siniestrados.html 301
+/coches-desguace.html /pages/coches-desguace.html 301
+/coches-no-arranca.html /pages/coches-no-arranca.html 301
+
+# Barrios de Oviedo
+/oviedo-centro.html /pages/oviedo-centro.html 301
+/oviedo-naranco.html /pages/oviedo-naranco.html 301
+/oviedo-corredoria.html /pages/oviedo-corredoria.html 301
+/oviedo-cristo.html /pages/oviedo-cristo.html 301
+/oviedo-teatinos.html /pages/oviedo-teatinos.html 301
+/oviedo-uviedo.html /pages/oviedo-uviedo.html 301
+/oviedo-argañosa.html /pages/oviedo-argañosa.html 301
+/oviedo-pumarin.html /pages/oviedo-pumarin.html 301
+/oviedo-ventanielles.html /pages/oviedo-ventanielles.html 301
+/oviedo-otero.html /pages/oviedo-otero.html 301
+/oviedo-colloto.html /pages/oviedo-colloto.html 301
+
+# Barrios de Gijón
+/gijon-calzada.html /pages/gijon-calzada.html 301
+/gijon-cimavilla.html /pages/gijon-cimavilla.html 301
+/gijon-llano.html /pages/gijon-llano.html 301
+/gijon-somio.html /pages/gijon-somio.html 301
+/gijon-montevil.html /pages/gijon-montevil.html 301
+/gijon-bibio.html /pages/gijon-bibio.html 301
+/gijon-arena.html /pages/gijon-arena.html 301
+/gijon-nuevo-gijon.html /pages/gijon-nuevo-gijon.html 301
+/gijon-contrueces.html /pages/gijon-contrueces.html 301
+/gijon-viesques.html /pages/gijon-viesques.html 301
+
+# Barrios de Avilés
+/aviles-centro.html /pages/aviles-centro.html 301
+/aviles-luz.html /pages/aviles-luz.html 301
+/aviles-versalles.html /pages/aviles-versalles.html 301
+/aviles-llaranes.html /pages/aviles-llaranes.html 301
+/aviles-cabrales.html /pages/aviles-cabrales.html 301
+/aviles-quirinal.html /pages/aviles-quirinal.html 301
+/aviles-carriona.html /pages/aviles-carriona.html 301
+/aviles-villalegre.html /pages/aviles-villalegre.html 301
+/aviles-miranda.html /pages/aviles-miranda.html 301
+
+# Barrios de Mieres
+/mieres-mieres.html /pages/mieres-mieres.html 301
+/mieres-figaredo.html /pages/mieres-figaredo.html 301
+/mieres-turon.html /pages/mieres-turon.html 301
+/mieres-ujo.html /pages/mieres-ujo.html 301
+/mieres-santa-rosa.html /pages/mieres-santa-rosa.html 301
+
+# Barrios de Siero
+/siero-lugones.html /pages/siero-lugones.html 301
+/siero-pola.html /pages/siero-pola.html 301
+/siero-fresneda.html /pages/siero-fresneda.html 301
+/siero-colloto.html /pages/siero-colloto.html 301
+/siero-peral.html /pages/siero-peral.html 301
+
+# Barrios de Llanera
+/llanera-posada.html /pages/llanera-posada.html 301
+/llanera-lugo.html /pages/llanera-lugo.html 301
+/llanera-morgal.html /pages/llanera-morgal.html 301
+
+# Combinadas: Oviedo + Temáticas
+/coches-averiados-oviedo.html /pages/coches-averiados-oviedo.html 301
+/coches-sin-itv-oviedo.html /pages/coches-sin-itv-oviedo.html 301
+/coches-siniestrados-oviedo.html /pages/coches-siniestrados-oviedo.html 301
+/coches-desguace-oviedo.html /pages/coches-desguace-oviedo.html 301
+/coches-no-arranca-oviedo.html /pages/coches-no-arranca-oviedo.html 301
+
+# Combinadas: Gijón + Temáticas
+/coches-averiados-gijon.html /pages/coches-averiados-gijon.html 301
+/coches-sin-itv-gijon.html /pages/coches-sin-itv-gijon.html 301
+/coches-siniestrados-gijon.html /pages/coches-siniestrados-gijon.html 301
+/coches-desguace-gijon.html /pages/coches-desguace-gijon.html 301
+/coches-no-arranca-gijon.html /pages/coches-no-arranca-gijon.html 301
+
+# Combinadas: Avilés + Temáticas
+/coches-averiados-aviles.html /pages/coches-averiados-aviles.html 301
+/coches-sin-itv-aviles.html /pages/coches-sin-itv-aviles.html 301
+/coches-siniestrados-aviles.html /pages/coches-siniestrados-aviles.html 301
+/coches-desguace-aviles.html /pages/coches-desguace-aviles.html 301
+/coches-no-arranca-aviles.html /pages/coches-no-arranca-aviles.html 301
+
+# Combinadas: Mieres + Temáticas
+/coches-averiados-mieres.html /pages/coches-averiados-mieres.html 301
+/coches-sin-itv-mieres.html /pages/coches-sin-itv-mieres.html 301
+/coches-siniestrados-mieres.html /pages/coches-siniestrados-mieres.html 301
+/coches-desguace-mieres.html /pages/coches-desguace-mieres.html 301
+/coches-no-arranca-mieres.html /pages/coches-no-arranca-mieres.html 301
+
+# Combinadas: Siero + Temáticas
+/coches-averiados-siero.html /pages/coches-averiados-siero.html 301
+/coches-sin-itv-siero.html /pages/coches-sin-itv-siero.html 301
+/coches-siniestrados-siero.html /pages/coches-siniestrados-siero.html 301
+/coches-desguace-siero.html /pages/coches-desguace-siero.html 301
+/coches-no-arranca-siero.html /pages/coches-no-arranca-siero.html 301
+
+# Combinadas: Llanera + Temáticas
+/coches-averiados-llanera.html /pages/coches-averiados-llanera.html 301
+/coches-sin-itv-llanera.html /pages/coches-sin-itv-llanera.html 301
+/coches-siniestrados-llanera.html /pages/coches-siniestrados-llanera.html 301
+/coches-desguace-llanera.html /pages/coches-desguace-llanera.html 301
+/coches-no-arranca-llanera.html /pages/coches-no-arranca-llanera.html 301
